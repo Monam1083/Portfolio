@@ -859,6 +859,20 @@
       .work-grid { grid-template-columns: 1fr 1fr; }
       .contact-grid { gap: 48px; }
     }
+    /* ── Hackathons ── */
+    .hack-featured { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 40px; align-items: center; padding: 32px; border: 1px solid rgba(201,168,76,0.35); background: rgba(240,236,228,0.02); margin-bottom: 24px; position: relative; z-index: 1; }
+    .hack-poster img, .hack-thumb img { display: block; width: 100%; height: auto; }
+    .hack-badge { font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; }
+    .hack-title { font-family: 'DM Serif Display', serif; font-size: clamp(28px, 3.5vw, 44px); font-weight: 400; margin-bottom: 8px; }
+    .hack-meta { font-size: 12px; line-height: 1.7; color: #FFD447; margin-bottom: 12px; }
+    .hack-links { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 24px; }
+    .hack-links a { color: var(--green); font-size: 12px; text-decoration: none; border-bottom: 1px solid rgba(16,185,129,0.35); padding-bottom: 3px; }
+    .hack-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; align-items: start; position: relative; z-index: 1; }
+    .hack-card { border: 1px solid rgba(240,236,228,0.08); background: rgba(240,236,228,0.02); padding: 24px; }
+    .hack-card .hack-title { font-size: 24px; }
+    .hack-thumb { display: block; margin-bottom: 20px; }
+    @media (min-width: 769px) and (max-width: 1150px) { .nav-links { display: none; } .nav-hamburger { display: flex; } }
+    @media (max-width: 900px) { .hack-featured { grid-template-columns: 1fr; padding: 20px; gap: 24px; } }
   </style>
   <script data-goatcounter="https://monam.goatcounter.com/count"
           async src="//gc.zgo.at/count.js"></script>
@@ -886,6 +900,7 @@
   <ul class="nav-links">
     <li><a href="#about">About</a></li>
     <li><a href="#work">Projects</a></li>
+    <li><a href="#hackathons">Hackathons</a></li>
     <li><a href="#resume">Timeline</a></li>
     <li><a href="#github-stats">GitHub</a></li>
     <li><a href="#contact">Contact</a></li>
@@ -899,6 +914,7 @@
 <div class="mobile-nav-drawer" id="mobileDrawer">
   <a href="#about" class="mobile-nav-link">About</a>
   <a href="#work" class="mobile-nav-link">Projects</a>
+  <a href="#hackathons" class="mobile-nav-link">Hackathons</a>
   <a href="#resume" class="mobile-nav-link">Timeline</a>
   <a href="#github-stats" class="mobile-nav-link">GitHub</a>
   <a href="#contact" class="mobile-nav-link">Contact</a>
@@ -1089,6 +1105,45 @@
   </div>
 </section>
   
+<section id="hackathons">
+  <div class="section-label">Hackathons</div>
+
+  <div class="hack-featured reveal cursor-hover-target">
+    <a class="hack-poster" href="hackathon-bayyanai-poster.jpg" target="_blank">
+      <img src="hackathon-bayyanai-poster.jpg" alt="BayyanAI winner poster, Best Open-Source AI Project" loading="lazy">
+    </a>
+    <div>
+      <div class="hack-badge">🏆 Winner · Best Open-Source AI Project</div>
+      <h3 class="hack-title">BayyanAI</h3>
+      <p class="hack-meta">Hacktoberfest Hack Day Lahore × Cloud Native Security Pakistan · 24 Oct 2026</p>
+      <p class="exp-desc">Speak your khata. A voice-powered ledger and stock management app for Karyana shopkeepers. Built by a team of three with Abdul Rehman Ahmad and Nimra Shahid.</p>
+      <div class="exp-tags"><span class="exp-tag">Flutter</span><span class="exp-tag">Firebase</span><span class="exp-tag">Open-Source AI</span></div>
+      <div class="hack-links">
+        <a href="https://github.com/Monam1083/BayanAI-" target="_blank">Source Code ↗</a>
+        <a href="hackathon-bayyanai-certificate.jpg" target="_blank">View Certificate ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hack-grid">
+    <div class="hack-card reveal cursor-hover-target">
+      <a class="hack-thumb" href="hackathon-nasa-space-apps.jpg" target="_blank">
+        <img src="hackathon-nasa-space-apps.jpg" alt="NASA Space Apps Challenge 2026 certificate" loading="lazy">
+      </a>
+      <div class="hack-badge">Participant · Galactic Problem Solver</div>
+      <h3 class="hack-title">NASA Space Apps Challenge</h3>
+      <p class="hack-meta">14–15 Nov 2026</p>
+      <p class="exp-desc">Application Developer on the team project Junior Astronaut Mission Trainer.</p>
+    </div>
+    <div class="hack-card reveal cursor-hover-target">
+      <div class="hack-badge">Participant</div>
+      <h3 class="hack-title">Vultr: Agent Rush Hackathon</h3>
+      <p class="hack-meta">LabLab.ai · 3–8 Nov 2026</p>
+      <p class="exp-desc">Received the LabLab.ai Certificate of Completion.</p>
+    </div>
+  </div>
+</section>
+
 <section id="resume">
 
   <div class="section-label">Experience</div>
@@ -1258,6 +1313,10 @@
 
   <div class="section-label" style="margin-top: 60px;">Certifications</div>
   <div class="certifications-grid">
+    <div class="cert-box reveal-slide cursor-hover-target">
+      <img src="hacktoberfest-completionist.jpg" alt="Hacktoberfest 2026 Completionist Certificate">
+      <div class="cert-name">Hacktoberfest 2026 Completionist</div>
+    </div>
     <div class="cert-box reveal-slide cursor-hover-target">
       <img src="IBM.png" alt="IBM Certificate">
       <div class="cert-name">Developing Mobile App with Flutter</div>
